@@ -82,7 +82,7 @@ An end-to-end analytics solution for sales forecasting, inventory optimization, 
 ## 🤝 Let's Connect
 
 - 📧 Email: kajal914256@gmail.com
-- 💼 LinkedIn: [Connect with me](YOUR_LINKEDIN_URL)
+- 💼 LinkedIn: [Connect with me](https://www.linkedin.com/in/kajal-singh-1337482a1/)
 - 🐙 GitHub: [kajal2304069](https://github.com/kajal2304069)
 
 ---
