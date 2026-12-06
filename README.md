@@ -73,12 +73,6 @@ An end-to-end analytics solution for sales forecasting, inventory optimization, 
 - Build With India: Team ranked in Top 5000 out of 25,000.
 - NPTEL: Gold Badge in The Joy of Computing using Python (93%).
 
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=kajal2304069&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=kajal2304069&layout=compact&theme=tokyonight&hide_border=true)
-
 ## 🤝 Let's Connect
 
 - 📧 Email: kajal914256@gmail.com
